@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Formulir Pembukaan Rekening BNI</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#f4f4f4;
+    margin:20px;
+}
+
+.container{
+    max-width:1100px;
+    margin:auto;
+    background:white;
+    border:2px solid #ccc;
+    padding:20px;
+}
+
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    border-bottom:2px solid #ccc;
+    padding-bottom:10px;
+}
+
+.logo{
+    color:#006699;
+    font-size:40px;
+    font-weight:bold;
+}
+
+.judul{
+    background:#ff6600;
+    color:white;
+    padding:10px;
+    text-align:center;
+    font-weight:bold;
+    flex-grow:1;
+    margin:0 20px;
+}
+
+.section-title{
+    background:#006d77;
+    color:white;
+    padding:8px;
+    margin-top:15px;
+    font-weight:bold;
+}
+
+.row{
+    display:flex;
+    gap:20px;
+}
+
+.col{
+    flex:1;
+}
+
+label{
+    display:block;
+    margin-top:8px;
+    font-size:14px;
+}
+
+input[type=text],
+input[type=date],
+input[type=email],
+textarea,
+select{
+    width:100%;
+    padding:6px;
+    margin-top:3px;
+    border:1px solid #999;
+    box-sizing:border-box;
+}
+
+.checkbox-group,
+.radio-group{
+    margin-top:5px;
+}
+
+.checkbox-group label,
+.radio-group label{
+    display:inline-block;
+    margin-right:15px;
+}
+
+.signature{
+    height:100px;
+    border:1px solid #999;
+    margin-top:20px;
+    text-align:center;
+    padding-top:40px;
+}
+
+button{
+    margin-top:20px;
+    padding:10px 20px;
+    background:#ff6600;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="header">
+    <div class="logo">BNI</div>
+
+    <div class="judul">
+        FORMULIR APLIKASI PEMBUKAAN REKENING INVESTOR (PERORANGAN)
+    </div>
+
+    <div class="logo">BNI</div>
+</div>
+
+<div class="section-title">
+A. DATA PEMOHON
+</div>
+
+<div class="row">
+
+<div class="col">
+
+<label>Nama Depan</label>
+<input type="text">
+
+<label>Nama Belakang</label>
+<input type="text">
+
+<label>Nama Alias</label>
+<input type="text">
+
+<label>Jenis Kelamin</label>
+<div class="radio-group">
+<input type="radio" name="jk"> Laki-Laki
+<input type="radio" name="jk"> Perempuan
+</div>
+
+<label>Status Pernikahan</label>
+<div class="radio-group">
+<input type="radio" name="status"> Menikah
+<input type="radio" name="status"> Lajang
+<input type="radio" name="status"> Janda/Duda
+</div>
+
+<label>Tanggal Lahir</label>
+<input type="date">
+
+<label>Nama Gadis Ibu Kandung</label>
+<input type="text">
+
+<label>Nomor Identitas</label>
+<input type="text">
+
+<label>Kewarganegaraan</label>
+<div class="radio-group">
+<input type="radio" name="wn"> WNI
+<input type="radio" name="wn"> WNA
+</div>
+
+<label>Agama</label>
+<div class="checkbox-group">
+<input type="checkbox"> Islam
+<input type="checkbox"> Kristen
+<input type="checkbox"> Katolik
+<input type="checkbox"> Hindu
+<input type="checkbox"> Buddha
+</div>
+
+</div>
+
+<div class="col">
+
+<label>Alamat Sesuai KTP</label>
+<textarea rows="4"></textarea>
+
+<label>Alamat Tempat Tinggal</label>
+<textarea rows="4"></textarea>
+
+<label>Desa/Kelurahan</label>
+<input type="text">
+
+<label>Kecamatan</label>
+<input type="text">
+
+<label>Kota</label>
+<input type="text">
+
+<label>Provinsi</label>
+<input type="text">
+
+<label>Kode Pos</label>
+<input type="text">
+
+<label>No Telepon</label>
+<input type="text">
+
+<label>No HP</label>
+<input type="text">
+
+<label>Email</label>
+<input type="email">
+
+</div>
+
+</div>
+
+<div class="section-title">
+B. LATAR BELAKANG PENDIDIKAN
+</div>
+
+<div class="checkbox-group">
+<input type="checkbox"> SD
+<input type="checkbox"> SMP
+<input type="checkbox"> SMA
+<input type="checkbox"> D1-D2
+<input type="checkbox"> D3
+<input type="checkbox"> S1
+<input type="checkbox"> S2
+<input type="checkbox"> S3
+</div>
+
+<div class="section-title">
+C. LATAR BELAKANG PEKERJAAN
+</div>
+
+<div class="checkbox-group">
+<input type="checkbox"> Pelajar/Mahasiswa
+<input type="checkbox"> Pegawai Swasta
+<input type="checkbox"> Pegawai Negeri
+<input type="checkbox"> Wirausaha
+<input type="checkbox"> Ibu Rumah Tangga
+<input type="checkbox"> TNI/POLRI
+</div>
+
+<div class="signature">
+Tanda Tangan Pemohon
+</div>
+
+<button type="submit">
+Simpan Data
+</button>
+
+</div>
+
+</body>
+</html>
